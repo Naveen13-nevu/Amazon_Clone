@@ -1,0 +1,241 @@
+
+body{
+    background: white;
+}
+
+.breadcrum{
+    padding: 10px 20px;
+    font: size 12px;
+    color: rgb(22, 15, 15);
+
+}
+.product-display{
+    min-height: 100%;
+    padding: 10px 20px;
+    display: flex;
+}
+
+.product--d-image{
+    display: flex;
+    gap: 10px;
+
+}
+.product-icons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.product-icons img {
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 5px;
+}
+.product--d-details{
+    margin: 0px 30px;
+}
+.product-title{
+    font-size: 25px;
+}
+.brand-store{
+    margin-top: 5px;
+    color:rgb(38, 111, 111);
+    font-size: 14px;
+}
+.product-rating{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.product-rating div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.product-rating p {
+    color:rgb(38, 111, 111);
+}
+.product-rating p span{
+    color: white;
+    background: rgb(233, 49, 49);
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 14px;
+
+}
+.product-rating h5{
+    font-weight: 500px;
+}
+.product-d-price{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+.product-d-price div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+.product-d-price div p{
+    font-size: 26px;
+    color: rgb(228, 28, 28);
+
+}
+.product-d-price div h1{
+
+    font-size: 14px;
+    font-weight: 500px;
+}
+.product-d-price div span{
+
+    font-size: 26px;
+    font-weight: 500px;
+}
+.product-d-price div h5{
+    font-size: 26px;
+    font-weight: 400px;
+    color: rgb(231, 160, 30);
+}
+.product-d-price h5 span{
+    text-decoration: line-through;
+
+}
+.product-d-price p span{
+    color:rgb(38, 111, 111);
+}
+.product-color-selection{
+    margin: 15px 0px;
+}
+.product-color-options{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.option{
+    display: flex;
+    align-items: center;
+    padding: 8px 12px;
+    border: 1px solid black;
+    gap: 10px;
+}
+
+.product-info{
+    display: grid;
+    grid-template-columns: auto auto;
+    max-width: 300px;
+    margin-bottom: 15px;
+}
+.product-description h1{
+    font-size: 20px;
+    margin: 15px 0;
+
+}
+.product-description ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}
+.product-d-purchase{
+    width: 100%;
+    max-width: 280px;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 20px;
+}
+.product-d-purchase .title{
+    display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+.product-d-purchase .price{
+    font-size: 16px;
+    font-weight: 400px;
+    margin: 10px 0;
+}
+.product-d-purchase .price span{
+    font-size: 36px;
+    padding: 2px;
+}
+.product-d-purchase .gap{
+    margin: 15px 0;
+
+}
+.product-d-purchase p span{
+    color: rgb(38, 111, 111);
+
+}
+.Delivery-location{
+    display: flex;
+    align-items: center;
+    gap: 3px;
+}
+.Product-Stock{
+    margin: 10px 0 ;
+    color: green;
+    font-weight: 400px;
+}
+.Product-Quantity{
+    padding: 8px 5px;
+    outline: none;
+    width: 100%;
+    border-radius: 5px;
+    background: #efefef;
+    background-color: #c1c1c1
+
+}
+.product-d-purchase .btn{
+    outline: none;
+    border: none;
+    background-color:#ffd814;
+    width: 100%;
+    padding: 10px 0;
+    margin-top: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+.product-d-purchase .product-buy{
+    background-color:orange ;
+}
+.product-seller-info{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 4px;
+    font-size: 14px;
+    color: darkolivegreen;
+}
+.product-seller-info span{
+    color: rgb(38, 111, 111);
+}
+.product-d-purchase hr{
+    margin: 20px 0px;
+
+}
+.product-add-list{
+    width: 100%;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: 1px solid black ;
+    text-align: start;
+background: white;
+cursor: pointer;
+}
+
+/* media query  */
+
+@media only Screen and (max-width:900px){
+
+    .product-display{
+        flex-wrap: wrap;
+    }
+}
+
+
+
+
+
+
+
